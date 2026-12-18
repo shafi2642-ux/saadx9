@@ -1,0 +1,6 @@
+{
+  "name": "CloudPhone",
+  "description": "Always-on cloud phone workspace with persistent no-reload virtual sessions, synced apps, clipboard, and snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
